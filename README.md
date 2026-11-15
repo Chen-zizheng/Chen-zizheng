@@ -170,6 +170,30 @@
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔩 steel-defect-yolo · 钢材表面缺陷检测
+
+`YOLOv8n` · `PyTorch` · `ONNX Runtime`
+
+6 类 1800 张 200×200 灰度图，按 1458 / 162 / 180 切分；test 上 mAP`50 0.72，逐类从 patches 的 0.94 到 crazing 的 0.42。导出的 ONNX 在 CPU 上单张 p50 9.8 ms，101.9 FPS。
+
+<sub>[代码、指标与曲线 →](https://github.com/Chen-zizheng/steel-defect-yolo)</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### ⚡ llm-serving · vLLM 并发压测
+
+`vLLM` · `Qwen2.5-1.5B` · `TTFT` · `吞吐`
+
+本地起 vLLM 服务，按并发 1 / 4 / 8 打请求，量首字延迟与输出吞吐：TTFT p50 从 33 ms 涨到 60 ms，吞吐从 65 tok/s 升到 451 tok/s。
+
+<sub>[代码、压测数据与踩坑 →](https://github.com/Chen-zizheng/llm-serving)</sub>
+
+</td>
+</tr>
 </table>
 
 ## 使用的技术
@@ -182,6 +206,8 @@
 | 数据 | SQL、MySQL、pandas、matplotlib |
 | 游戏 | Unity（团结引擎）、C#、UGUI、DOTween |
 | 检索 | BM25、工具调用、引用校验、拒答策略 |
+| 视觉 | YOLOv8、ONNX 导出、CPU 推理延迟测量 |
+| 服务 | vLLM 部署、并发压测、TTFT / 吞吐 |
 
 ---
 
