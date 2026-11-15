@@ -14,6 +14,19 @@
 
 <table>
 <tr>
+<td colspan="2" align="center" valign="top">
+
+### 📚 doc-agent · 能拒答的文档问答 Agent
+
+`Java` `MIDDOT `BM25` `MIDDOT `DeepSeek API` `MIDDOT `pytest`
+
+把八个仓库的 README 切成段落，模型只能通过检索、展开原文、查数字表三个工具取材料；引用不在本轮检索结果里的答案降级成拒答。40 条评测里 38 条通过，两条没过的都是模型自己心算了百分比。
+
+<sub>[代码、评测与拒答示例 →](https://github.com/Chen-zizheng/doc-agent)</sub>
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🎫 工单管理系统
@@ -168,6 +181,7 @@
 | 系统 | C / C++、Linux、网络 I/O、多线程、CMake |
 | 数据 | SQL、MySQL、pandas、matplotlib |
 | 游戏 | Unity（团结引擎）、C#、UGUI、DOTween |
+| 检索 | BM25、工具调用、引用校验、拒答策略 |
 
 ---
 
