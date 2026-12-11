@@ -211,7 +211,7 @@
 
 `Unity（团结引擎）` · `C#` · `UGUI` · `DOTween`
 
-围绕时间轴安排出牌与防御，包含职业、卡牌强化、遗物和事件，以及地图、战斗、奖励与商店的关卡循环。
+一格一秒的时间轴：牌要占格，敌人的招式也占格，算的是这一击落在第几格。双职业、十层地图、24 张卡与玻璃卡框，另有教学关、市场原型和六态立绘。600 局模拟通关率 42.2%。
 
 <sub>[项目介绍 →](https://github.com/Chen-zizheng/CardGame) · [Windows 下载](https://github.com/Chen-zizheng/CardGame/releases)</sub>
 
